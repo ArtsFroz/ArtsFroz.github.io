@@ -4,112 +4,389 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portofolio Thomas Wiranata Putra</title>
-<meta name="description" content="Model computer vision dan aplikasi AI karya Thomas Wiranata Putra: FreshScan GPT, Batik Nitik, BirdAI, InLine, dan Mindy.">
+<meta name="description" content="Portofolio AI/ML Thomas Wiranata Putra, mahasiswa Artificial Intelligence Binus University: FreshScan GPT, Batik Nitik, BirdAI, InLine, dan Mindy. Mencari tempat magang AI/ML.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Thomas Wiranata Putra, portofolio AI/ML">
-<meta property="og:description" content="Model computer vision dan aplikasi AI karya Thomas Wiranata Putra: FreshScan GPT, Batik Nitik, BirdAI, InLine, dan Mindy.">
+<meta property="og:description" content="Mahasiswa AI Binus University. Melatih model computer vision, lalu memeriksa di mana model itu salah. Mencari tempat magang AI/ML.">
 <meta property="og:url" content="https://artsfroz.github.io/">
 <meta property="og:image" content="https://artsfroz.github.io/img/pratinjau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#3b1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f6b3c1' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%230a4dff' stroke-width='3' d='M5.5 5.5h21v21h-21z'/%3E%3Cpath fill='%23350d1c' d='M10 10h12v3.4h-4.1V23h-3.8v-9.6H10z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--wall:light-dark(#f6b3c1,#3b1424);--ink:light-dark(#350d1c,#fbdce3);--deep:light-dark(#4a1428,#240a15);--ondeep:#fbdce3;--page:light-dark(#fff,#1b0810);--box:light-dark(#0a4dff,#7fa6ff);--onbox:light-dark(#fff,#10142b);--line:light-dark(#e5c3cb,#58283a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;scroll-behavior:smooth}
-body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.5vw,44px)}h3{font-size:clamp(24px,3vw,32px)}
-p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--box);outline-offset:3px}
-.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@font-face{font-family:"Familjen Grotesk";src:url(fonts/familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@property --x{syntax:"<percentage>";inherits:true;initial-value:36%}
+
+:root{color-scheme:dark;
+--wall:#3b1424;--ink:#fbdce3;--soft:#d3a5b2;
+--deep:#240a15;--ondeep:#fbdce3;--ondeepsoft:#dba9b7;
+--page:#1b0810;--line:#4b2030;
+--model:#6f97ff;--onmodel:#0d1330;--track:#3a1826}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1}
+h3{font-size:clamp(34px,4.6vw,56px);line-height:1}
+p,dl,dd,figure,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--model);outline-offset:3px}
+.in{max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,4.5vw,56px)}
+section{scroll-margin-top:0}
+.lead{font:500 clamp(21px,2.1vw,27px)/1.25 "Familjen Grotesk",system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.utuh{white-space:nowrap}
+.kecil{font-size:15px;line-height:1.45;color:var(--soft)}
+.jawab{display:inline-block;background:var(--model);color:var(--onmodel);font-size:15px;line-height:1.3;font-weight:600;padding:6px 10px}
+.tombol{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.tombol:hover{text-decoration:underline}
+.tombol.utama{background:var(--ink);color:var(--wall)}
+
+/* pembuka */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);background:var(--wall);min-height:min(92svh,840px)}
+.kiri{display:flex;flex-direction:column;padding:18px clamp(16px,4.5vw,56px) clamp(28px,4vw,52px);padding-left:max(clamp(16px,4.5vw,56px),calc((100vw - 1280px)/2 + 56px))}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:auto}
+nav a{padding:12px 0;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(58px,8.7vw,128px);line-height:.88;letter-spacing:-.045em;font-weight:700;margin:40px 0 28px -.04em}
+.hero .lead{max-width:25em}
+.hero .lead+p{margin-top:12px;max-width:44ch}
+.aksi{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.geser{position:relative;display:flex;flex-direction:column;background:var(--deep);--x:36%;animation:buka 1.5s cubic-bezier(.6,0,.2,1) .35s backwards}
+@keyframes buka{from{--x:100%}}
+.geser.pakai{animation:none}
+.foto{position:relative;flex:1;overflow:hidden;min-height:340px}
+.foto img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:56% 50%}
+.foto img+img{clip-path:inset(0 0 0 var(--x))}
+.foto i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#0a4dff;pointer-events:none}
+.foto i::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;background:#0a4dff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46' fill='none' stroke='%23fff' stroke-width='2.5'%3E%3Cpath d='M18 15l-8 8 8 8M28 15l8 8-8 8'/%3E%3C/svg%3E")}
+.foto input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.foto input::-webkit-slider-thumb{-webkit-appearance:none;width:4px;height:100%}
+.foto input::-moz-range-thumb{width:4px;height:100%;border:0}
+.foto input:focus-visible+i::after{outline:3px solid #fff;outline-offset:2px}
+html:not(.js) .foto input,html:not(.js) .foto i::after{display:none}
+.foto .jawab{position:absolute;left:0;bottom:0;font-size:17px;padding:10px 16px}
+.geser figcaption{color:var(--ondeep);font-size:15px;line-height:1.45;padding:12px 16px 14px}
+
+/* daftar proyek */
+.daftar{padding-block:clamp(48px,6vw,88px)}
+.daftar h2{margin-bottom:22px}
+.daftar a{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:2px 28px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);text-decoration:none}
+.daftar li:last-child a{border-bottom:1px solid var(--line)}
+.daftar b{font:600 23px/1.2 "Familjen Grotesk",system-ui,sans-serif;letter-spacing:-.01em}
+.daftar a:hover b{text-decoration:underline;text-decoration-thickness:2px}
+.daftar a span:last-child{color:var(--soft)}
+
+/* proyek unggulan */
+.proyek{padding-block:clamp(56px,7vw,104px)}
+.proyek+.proyek{border-top:1px solid var(--line)}
+.gelap{background:var(--deep);color:var(--ondeep);--soft:var(--ondeepsoft);--line:#7a3a51;--track:#6a2b42;border:0!important}
+.gelap :focus-visible{outline-color:#fff}
+.judul{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 48px;align-items:start}
+.judul .lead+p{margin-top:12px;max-width:62ch}
+.fakta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 32px;margin-top:clamp(30px,4vw,48px)}
+.fakta.tiga{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.fakta.dua{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0;align-content:start}
+dt{font:600 19px/1.25 "Familjen Grotesk",system-ui,sans-serif;margin-bottom:6px}
+.fakta dd{font-size:16px;line-height:1.5}
+.pakai-alat{margin-top:26px}
+
+.bukti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:clamp(28px,4vw,44px)}
+.bukti .pasang{display:grid;gap:4px;border:3px solid var(--model)}
+.bukti .jawab{display:block}
+.bukti img{aspect-ratio:3/2;object-fit:cover}
+.bukti figcaption,.kain figcaption{margin-top:10px;font-size:16px}
+.batang{margin-top:16px;font-size:15px}
+.batang div+div{margin-top:8px}
+.batang span{display:flex;justify-content:space-between;gap:12px}
+.batang i,.f1 i{display:block;height:9px;margin-top:3px;background:var(--model);border-radius:0 4px 4px 0}
+
+.kain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:clamp(28px,4vw,44px)}
+.dua-kolom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,5vw,72px);margin-top:clamp(36px,5vw,60px)}
+.grafik h4{font:600 19px/1.3 "Familjen Grotesk",system-ui,sans-serif;margin:0 0 4px}
+.kunci{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;margin-bottom:16px}
+.kunci span::before,.titik::before,.titik::after{content:"";width:13px;height:13px;border-radius:50%;border:3px solid #f6b3c1}
+.kunci span::before{display:inline-block;margin-right:7px;vertical-align:-2px}
+.kunci span+span::before{background:#f6b3c1}
+.metode{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;padding-block:9px;font-size:16px}
+.metode em{font-style:normal;font-variant-numeric:tabular-nums}
+.titik{grid-column:1/-1;position:relative;height:17px;margin:3px 7px 0;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.titik i{position:absolute;top:50%;height:3px;margin-top:-1.5px;left:var(--b);right:calc(100% - var(--a));background:#f6b3c1}
+.titik::before,.titik::after{position:absolute;top:2px;margin-left:-6.5px;z-index:1}
+.titik::before{left:var(--a);background:var(--deep)}
+.titik::after{left:var(--b);background:#f6b3c1}
+
+.suara{margin-top:clamp(28px,4vw,44px);display:grid;gap:14px}
+.suara figure{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,10fr);gap:4px 20px;align-items:center}
+.suara img{aspect-ratio:16/3;object-fit:fill;background:#1b0810}
+.suara .jawab{margin-bottom:6px}
+.suara p{font-size:16px}
+.waktu{display:flex;justify-content:space-between;margin-left:calc((100% - 20px)*3/13 + 20px)}
+.f1{columns:2;column-gap:32px;font-size:15px;margin-top:14px}
+.f1 li{break-inside:avoid;padding-bottom:9px;line-height:1.3}
+.f1 span{display:flex;justify-content:space-between;gap:8px}
+.f1 em,.batang em{font-style:normal;font-variant-numeric:tabular-nums}
+
+/* aplikasi */
+.aplikasi{background:var(--wall);padding-block:clamp(56px,7vw,104px)}
+.aplikasi .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px clamp(40px,7vw,104px)}
+.aplikasi article{display:flex;flex-direction:column}
+.layar{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:30px;max-width:500px}
+.layar img{border-radius:18px;box-shadow:0 0 0 1px #fbdce333,0 18px 40px -18px #350d1c88}
+.layar img+img{margin-top:44px;margin-bottom:-44px}
+.aplikasi h3{margin-top:44px}
+.aplikasi .lead{margin-top:12px}
+.aplikasi .lead+p{margin-top:12px}
+.aplikasi .fakta{grid-template-columns:1fr;gap:16px;margin-top:22px}
+.aplikasi dt{margin-bottom:2px}
+.aplikasi .tombol{margin-top:26px;align-self:start}
+.aplikasi{--soft:#d3a5b2}
+
+/* lainnya, keahlian */
+.baris{padding-block:clamp(48px,6vw,88px)}
+.baris+.baris{padding-top:0}
+.baris h2{margin-bottom:22px}
+.baris article,.baris dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:6px 28px;padding-block:20px;border-top:1px solid var(--line)}
+.baris h3{font-size:23px;line-height:1.2;letter-spacing:-.01em}
+.baris dt{font-size:23px;line-height:1.2;margin:0}
+.baris a{overflow-wrap:anywhere}
+
+footer{background:var(--deep);color:var(--ondeep);padding-block:clamp(56px,8vw,112px) 32px;--soft:var(--ondeepsoft)}
+footer :focus-visible{outline-color:#fff}
+footer h2{font-size:clamp(40px,7vw,92px);line-height:.95;letter-spacing:-.035em;max-width:11em}
+footer .lead{margin-top:20px;max-width:32em}
+footer .tombol{border-color:var(--ondeep)}
+footer .tombol.utama{background:#f6b3c1;border-color:#f6b3c1;color:#350d1c;overflow-wrap:anywhere}
+.sumber{margin-top:clamp(56px,8vw,104px);padding-top:18px;border-top:1px solid #7a3a51;font-size:14px;line-height:1.5;color:var(--ondeepsoft);max-width:none}
+
+@media(max-width:1000px){
+.fakta,.fakta.tiga{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dua-kolom,.judul{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.kiri{padding-left:16px}
+h1{margin-top:22px}
+.foto{flex:none;min-height:0;aspect-ratio:1/1}
+.foto .jawab{font-size:16px}
+.daftar a,.baris article,.baris dl div{grid-template-columns:minmax(0,1fr)}
+.fakta,.fakta.dua,.fakta.tiga,.bukti,.aplikasi .in{grid-template-columns:minmax(0,1fr)}
+.fakta,.fakta.dua{gap:20px}
+.bukti{gap:22px}.bukti .pasang{grid-template-columns:1fr 1fr}.bukti .jawab{grid-column:1/-1}
+.kain{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.kain figure:last-child{grid-column:1/-1}
+.suara{gap:22px}.suara figure{grid-template-columns:minmax(0,1fr)}.suara figcaption{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}.suara .jawab{margin:0}.suara img{aspect-ratio:3/1}
+.waktu{margin-left:0;margin-top:-14px}
+.f1{column-gap:20px}
+.tombol{padding-inline:15px}
+footer .tombol.utama{font-size:min(16px,4.1vw)}
+.bukti img{aspect-ratio:8/7}
+.daftar a{padding-block:12px}
+}
+@media(max-width:480px){.f1{columns:1}.f1 li{display:grid;grid-template-columns:minmax(0,1fr) 33%;gap:10px;align-items:center;padding-bottom:4px}.f1 i{margin:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{.hero{min-height:0}.geser{display:none}}
 </style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
-<style>
-header{background:var(--wall)}
-nav{display:flex;flex-wrap:wrap;gap:0 22px;padding-block:12px}
-nav a{padding:10px 0;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
-.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 48px;align-items:end;padding-block:clamp(24px,5vw,64px) clamp(28px,4vw,48px)}
-h1{font-size:clamp(38px,6vw,60px)}
-.intro p{font-size:19px}
-.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;padding-bottom:clamp(28px,4vw,56px)}
-.shelf a{position:relative;display:block;text-decoration:none;border:3px solid var(--box);margin-top:34px}
-.shelf b{position:absolute;left:-3px;bottom:100%;background:var(--box);color:var(--onbox);font-size:14px;line-height:1.2;padding:6px 10px;white-space:nowrap}
-.shelf img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.shelf a:hover b{text-decoration:underline}
-@media(max-width:700px){.intro{grid-template-columns:minmax(0,1fr)}.shelf{gap:0 10px}.shelf b{font-size:13px;padding:5px 5px;letter-spacing:-.02em}}
-</style>
-<header>
-<div class="in">
-<nav aria-label="Navigasi utama"><a href="#proyek">Proyek</a><a href="#keahlian">Keahlian</a><a href="https://github.com/ArtsFroz">GitHub</a></nav>
-<div class="intro">
+<header class="hero">
+<div class="kiri">
+<nav aria-label="Navigasi utama"><a href="#proyek">Proyek</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
 <h1>Thomas Wiranata Putra</h1>
-<p>Mahasiswa Artificial Intelligence Binus University. Saya membangun model computer vision dan aplikasi AI, dari deteksi kesegaran buah sampai pengenalan motif batik.</p>
+<p class="lead">Saya melatih model computer vision, lalu memeriksa di mana model itu salah.</p>
+<p>Mahasiswa Artificial Intelligence di Binus University, dan sedang mencari tempat magang AI/ML.</p>
+<div class="aksi"><a class="tombol utama" href="mailto:thomaswiraputra181907154@gmail.com">Kirim email</a><a class="tombol" href="https://www.linkedin.com/in/thomas-putra-225a14325">LinkedIn</a><a class="tombol" href="https://github.com/ArtsFroz">GitHub</a></div>
 </div>
-<div class="shelf">
-<a href="#freshscan"><b>FreshScan GPT</b><img src="img/freshscan-atas.jpg" alt="Delima dengan peta perhatian model" width="250" height="250"></a>
-<a href="#batik"><b>Batik Nitik</b><img src="img/batik-contoh.jpg" alt="Motif batik Sekar Cengkeh" width="512" height="512"></a>
-<a href="#birdai"><b>BirdAI</b><img src="img/birdai-catbird.jpg" alt="Mel-spectrogram suara burung" width="343" height="340"></a>
+<figure class="geser" id="geser">
+<div class="foto">
+<img src="img/jambu.webp" width="1200" height="1048" alt="Foto uji: jambu biji dengan bercak busuk kehitaman di sisi kanan">
+<img src="img/jambu-cam.webp" width="1200" height="1048" alt="Peta Grad-CAM untuk foto yang sama: bagian yang terang tepat mengenai bercak busuk">
+<input type="range" min="0" max="100" value="36" aria-label="Geser batas antara foto asli dan peta Grad-CAM"><i></i>
+<span class="jawab">Tebakan model: jambu biji busuk</span>
 </div>
-</div>
+<figcaption>Kiri: foto uji. Kanan: bagian terang adalah yang paling memengaruhi tebakan (Grad-CAM). Model dari proyek <a href="#freshscan">FreshScan GPT</a>.</figcaption>
+</figure>
 </header>
 
 <main>
-<style>
-#proyek{padding-block:clamp(40px,6vw,80px)}
-article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 48px;padding-block:32px;border-top:2px solid var(--line)}
-#proyek h2{margin-bottom:28px}
-article h3+p{margin-top:8px;font-weight:600}
-article ul{margin:0;padding-left:1.1em;max-width:64ch}article li+li{margin-top:6px}
-.t{margin-top:14px;font-size:15px}
-.l{display:inline-block;margin-top:10px;padding-block:8px;color:var(--box);font-weight:600}
-.f{grid-column:1/-1;display:grid;gap:18px 24px;margin-top:14px}
-.w{grid-template-columns:repeat(3,minmax(0,1fr))}.m{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}.p{grid-template-columns:repeat(2,minmax(0,260px));grid-column:2}
-figure{margin:0}figure img{display:block;width:100%;height:auto}.m img{aspect-ratio:1;object-fit:cover}.p img{border:1px solid var(--line)}
-figcaption{margin-top:8px;font-size:15px;line-height:1.35}.n{grid-column:1/-1;font-size:15px}
-.b h4{margin:0 0 10px;font:600 16px/1.3 "Instrument Sans",system-ui,sans-serif}.b div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:15px;margin-top:8px}.b i{flex:none;height:10px;background:var(--box)}.b div::after{content:"";flex:1 0 100%;order:1}.b i{order:2}
-@media(max-width:700px){article,.w{grid-template-columns:minmax(0,1fr)}.m{grid-template-columns:repeat(2,minmax(0,1fr))}.b{grid-column:1/-1}#birdai .w{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.f{gap:16px 12px}.p{grid-column:1}footer a.g{padding-inline:14px;font-size:15px}}
-</style>
-<section id="proyek"><div class="in">
+<section class="daftar in" id="proyek">
 <h2>Proyek</h2>
-<article id="freshscan"><div><h3>FreshScan GPT</h3><p>Deteksi kesegaran buah dan sayur</p></div>
-<div><ul><li>Mengembangkan bagian AI dalam proyek kelompok: model transfer learning ResNet50 untuk 44 kelas dengan akurasi 98,60% pada 8.043 gambar uji, serta chatbot Phi-2 yang di-fine-tune dengan LoRA.</li><li>Hasil model ditampilkan di web app bersama chatbot tanya jawab tentang penyimpanan bahan.</li></ul><p class="t"><strong>Teknologi:</strong> PyTorch, ResNet50, Phi-2 LoRA, Flask</p></div><div class="f w"><figure><img src="img/freshscan-stroberi.jpg" alt="Foto stroberi busuk dan peta perhatian model di sampingnya" width="510" height="250" loading="lazy"><figcaption>Stroberi, diprediksi busuk</figcaption></figure><figure><img src="img/freshscan-delima.jpg" alt="Foto delima segar dan peta perhatian model di sampingnya" width="510" height="250" loading="lazy"><figcaption>Delima, diprediksi segar</figcaption></figure><figure><img src="img/freshscan-apel.jpg" alt="Foto apel segar dan peta perhatian model di sampingnya" width="510" height="250" loading="lazy"><figcaption>Apel, diprediksi segar</figcaption></figure><p class="n">Kiri foto asli, kanan Grad-CAM: warna merah menandai area yang paling memengaruhi keputusan model. Ketiga prediksi ini benar.</p></div></article>
-<article id="batik"><div><h3>Batik Nitik</h3><p>Benchmark few-shot untuk motif batik</p></div>
-<div><ul><li>Mengerjakan bagian AI dalam riset kelompok yang membandingkan 5 metode klasifikasi pada 59 motif, dengan 1–3 gambar contoh per motif dan 600 episode per pengaturan.</li><li>Pada kain berbeda, prototype ResNet-50 mencapai macro F1 90,62% (5-way 3-shot) dan 79,20% (20-way 3-shot), dengan 40 gambar uji.</li></ul><p class="t"><strong>Teknologi:</strong> PyTorch, ResNet-50, DINOv2, CLIP</p></div><div class="f m"><figure><img src="img/batik-contoh.jpg" alt="Motif Sekar Cengkeh dari dataset Batik Nitik 960" width="512" height="512" loading="lazy"><figcaption>Gambar contoh, Sekar Cengkeh</figcaption></figure><figure><img src="img/batik-uji.jpg" alt="Motif Sekar Cengkeh dari dataset Batik Nitik Sarimbit 120" width="512" height="534" loading="lazy"><figcaption>Gambar uji, kain berbeda</figcaption></figure><div class="b"><h4>Macro F1 pada kain berbeda, 20-way 3-shot</h4><div><span>Prototype ResNet-50</span><b>79,20%</b><i style="width:79.2%"></i></div><div><span>Klasifikasi linear di atas ResNet-50</span><b>78,80%</b><i style="width:78.8%"></i></div><div><span>Prototype DINOv2</span><b>73,34%</b><i style="width:73.34%"></i></div><div><span>Prototype CLIP</span><b>24,51%</b><i style="width:24.51%"></i></div><div><span>CLIP zero-shot</span><b>0,79%</b><i style="width:0.79%"></i></div></div><p class="n">Gambar dari dataset Batik Nitik 960 dan Batik Nitik Sarimbit 120 (Minarno dkk.).</p></div></article>
-<article id="birdai"><div><h3>BirdAI</h3><p>Klasifikasi suara burung</p></div>
-<div><ul><li>Merancang model dan menulis kode training dengan MixUp dan Focal Loss untuk data tidak seimbang (proyek kelompok).</li><li>Mencapai akurasi validasi 80,91% dan macro F1 0,79 pada 20 spesies.</li></ul><p class="t"><strong>Teknologi:</strong> PyTorch, EfficientNet-B0, Mel-spectrogram, Streamlit</p></div><div class="f w"><figure><img src="img/birdai-catbird.jpg" alt="Mel-spectrogram suara Grey Catbird" width="343" height="340" loading="lazy"><figcaption>Grey Catbird, prediksi benar</figcaption></figure><figure><img src="img/birdai-swallow.jpg" alt="Mel-spectrogram suara Barn Swallow" width="342" height="340" loading="lazy"><figcaption>Barn Swallow, prediksi benar</figcaption></figure><figure><img src="img/birdai-junco.jpg" alt="Mel-spectrogram suara Dark-eyed Junco" width="342" height="340" loading="lazy"><figcaption>Dark-eyed Junco, salah diprediksi Common Yellowthroat</figcaption></figure><p class="n">Suara diubah menjadi Mel-spectrogram, lalu diklasifikasikan seperti gambar.</p></div></article>
-<article id="inline"><div><h3>InLine</h3><p>Prediksi keramaian kantin kampus</p><a class="l" href="https://inlineventure.netlify.app">Buka InLine</a></div>
-<div><ul><li>Mengembangkan PWA (proyek kelompok) yang memprediksi keramaian kantin BINUS dari jadwal kelas dan memberi rekomendasi tempat lewat chat AI.</li><li>Membuat pengecekan jawaban AI terhadap data aplikasi, login, dan verifikasi pengguna; alur pemesanan dan pembayaran masih simulasi.</li></ul><p class="t"><strong>Teknologi:</strong> React, TypeScript, Firebase, Gemini API, Netlify</p></div><div class="f p"><figure><img src="img/inline-beranda.jpg" alt="Beranda InLine dengan kotak AI Rekomendasi" width="520" height="949" loading="lazy"><figcaption>Beranda dan chat rekomendasi</figcaption></figure><figure><img src="img/inline-keramaian.jpg" alt="Halaman tempat dengan grafik prediksi keramaian" width="520" height="949" loading="lazy"><figcaption>Prediksi keramaian per jam</figcaption></figure></div></article>
-<article id="mindy"><div><h3>Mindy</h3><p>Pendamping kesehatan mental berbasis AI</p><a class="l" href="https://github.com/ArtsFroz/AOL_HCI_Mindy">Lihat kode Mindy</a></div>
-<div><ul><li>Web app lebih dari 15 halaman untuk mata kuliah HCI, dengan maskot penguin bernama Pip.</li><li>Antarmuka menyesuaikan suasana hati pengguna, dilengkapi latihan pernapasan dan deteksi kondisi krisis.</li><li>Dibuat dalam dua versi, React/Vite dan HTML/CSS/JS murni, lalu dirilis sebagai PWA di Netlify.</li></ul><p class="t"><strong>Teknologi:</strong> React, Vite, Gemini 2.5 Flash API, PWA, Netlify</p></div><div class="f p"><figure><img src="img/mindy-beranda.jpg" alt="Beranda Mindy" width="520" height="949" loading="lazy"><figcaption>Beranda</figcaption></figure><figure><img src="img/mindy-mood.jpg" alt="Halaman mencatat suasana hati di Mindy" width="520" height="949" loading="lazy"><figcaption>Mencatat suasana hati</figcaption></figure></div></article>
-<article id="tekstil"><div><h3>Predictive Maintenance Tekstil</h3><p>Submission AI Innovation Competition, COMPFEST&nbsp;18</p><a class="l" href="https://github.com/RYNHRMNZ/Textile-Machine-Maintenance-Prediction">Lihat repo proyek</a></div>
-<div><ul><li>Aplikasi yang memprediksi kebutuhan perawatan mesin di industri tekstil.</li><li>Model disajikan lewat antarmuka Streamlit.</li></ul><p class="t"><strong>Teknologi:</strong> machine learning, Streamlit</p></div></article>
+<ul>
+<li><a href="#freshscan"><b>FreshScan GPT</b><span>Menebak segar atau busuk dari foto buah dan sayur</span><span>Bagian saya: model gambar dan chatbot</span></a></li>
+<li><a href="#batik"><b>Batik Nitik</b><span>Mengenali motif batik dari satu sampai tiga contoh</span><span>Bagian saya: AI dalam riset kelompok</span></a></li>
+<li><a href="#birdai"><b>BirdAI</b><span>Mengenali spesies burung dari suaranya</span><span>Bagian saya: rancangan model dan kode pelatihan</span></a></li>
+<li><a href="#inline"><b>InLine</b><span>Memperkirakan keramaian kantin kampus</span><span>Bagian saya: web app dan integrasi AI</span></a></li>
+<li><a href="#mindy"><b>Mindy</b><span>Mencatat suasana hati dan bercerita ke chatbot</span><span>Proyek kelompok mata kuliah HCI</span></a></li>
+<li><a href="#lainnya"><b>Predictive Maintenance Tekstil</b><span>Memprediksi kapan mesin perlu dirawat</span><span>Submission lomba COMPFEST&nbsp;18</span></a></li>
+</ul>
+</section>
+
+<section class="proyek" id="freshscan"><div class="in">
+<div class="judul">
+<h3>FreshScan GPT</h3>
+<div><p class="lead">Dengan transfer learning, gambar yang salah ditebak turun dari 266 menjadi 77.</p>
+<p>Web app yang menilai kesegaran buah dan sayur dari foto, lalu menjawab pertanyaan tentang cara menyimpannya.</p></div>
+</div>
+<div class="bukti">
+<figure><div class="pasang"><span class="jawab">Apel busuk, 96%</span><img src="img/apel.webp" width="640" height="560" loading="lazy" alt="Foto uji dua apel busuk"><img src="img/apel-cam.webp" width="640" height="560" loading="lazy" alt="Grad-CAM menyorot bagian busuk di kedua apel"></div><figcaption>Benar. Yang disorot adalah bagian busuknya.</figcaption></figure>
+<figure><div class="pasang"><span class="jawab">Kentang busuk, 97%</span><img src="img/kentang.webp" width="640" height="560" loading="lazy" alt="Foto uji dua kentang merah, satu dengan kulit rusak"><img src="img/kentang-cam.webp" width="640" height="560" loading="lazy" alt="Grad-CAM menyorot kulit kentang yang rusak"></div><figcaption>Benar, walaupun kentang busuk adalah kelas terlemah model ini.</figcaption></figure>
+<figure><div class="pasang"><span class="jawab">Jeruk nipis busuk, 97%</span><img src="img/nipis.webp" width="640" height="560" loading="lazy" alt="Foto uji jeruk nipis kuning dengan bintik gelap"><img src="img/nipis-cam.webp" width="640" height="560" loading="lazy" alt="Grad-CAM menyorot jeruk nipis dan sebagian latar di sampingnya"></div><figcaption>Salah. Label aslinya segar, tapi kulitnya memang berbintik gelap.</figcaption></figure>
+</div>
+<dl class="fakta tiga">
+<div><dt>Peran</dt><dd>Proyek kelompok, 2026. Saya mengerjakan bagian AI: model gambar dan chatbot Phi-2 yang <span class="utuh">di-fine-tune</span> dengan LoRA.</dd></div>
+<div><dt>Keputusan</dt><dd>ResNet-50 dilatih dua tahap, lapisan akhir dulu, lalu blok terakhirnya. Focal Loss dan bobot kelas dipakai karena isi tiap kelas timpang, dari 51 sampai 6.140 gambar.</dd></div>
+<div><dt>Cara menguji</dt><dd>Dari 8.043 gambar uji, 5.476 ternyata punya salinan di data latih, misalnya foto yang diputar atau dijepret beruntun. Semuanya dikeluarkan, lalu kedua model diuji ulang.</dd></div>
+<div><dt>Hasil</dt><dd>Akurasi 97,00% dan macro F1 0,97 pada 2.567 gambar uji tanpa salinan. Kalau salinannya ikut dihitung, akurasinya 98,60%.
+<div class="batang" role="group" aria-label="Gambar uji tanpa salinan yang salah ditebak, dari 2.567 gambar"><div><span>CNN dari nol, salah <em>266</em></span><i style="width:100%"></i></div><div><span>ResNet-50, salah <em>77</em></span><i style="width:28.9%"></i></div></div></dd></div>
+<div><dt>Batasan</dt><dd>Gambar uji yang tersisa hanya mencakup 30 dari 44 kelas. Kelas terlemahnya kentang busuk, dengan F1 0,87.</dd></div>
+<div><dt>Teknologi</dt><dd>PyTorch, ResNet-50, Grad-CAM, Phi-2, LoRA, Flask</dd></div>
+</dl>
 </div></section>
 
-<style>
-#keahlian{padding-block:clamp(40px,6vw,80px)}
-dl{margin:28px 0 0}dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px 32px;padding-block:18px;border-top:2px solid var(--line)}
-dt{font:700 20px/1.3 "Familjen Grotesk",system-ui,sans-serif}dd{margin:0}
-@media(max-width:700px){dl div{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="keahlian"><div class="in"><h2>Keahlian</h2><dl>
-<div><dt>Computer Vision</dt><dd>PyTorch, transfer learning, klasifikasi gambar</dd></div>
-<div><dt>NLP dan LLM</dt><dd>Gemini API, prompt engineering</dd></div>
-<div><dt>Bahasa pemrograman</dt><dd>Python, C, JavaScript, HTML/CSS, Pine Script</dd></div>
-<div><dt>Web dan alat</dt><dd>React, Vite, Streamlit, Netlify, Figma, alat bantu AI, Cisco Packet Tracer</dd></div>
-</dl></div></section>
+<section class="proyek gelap" id="batik"><div class="in">
+<div class="judul">
+<h3>Batik Nitik</h3>
+<div><p class="lead">Skor 100% di pengujian pertama ternyata karena soalnya terlalu mudah.</p>
+<p>Benchmark few-shot: model mengenali 59 motif batik hanya dari satu sampai tiga gambar contoh per motif.</p></div>
+</div>
+<div class="kain">
+<figure><img src="img/klampok-1.webp" width="640" height="640" loading="lazy" alt="Motif batik Klampok Arum, foto contoh pertama"><figcaption>Klampok Arum, contoh 1</figcaption></figure>
+<figure><img src="img/klampok-2.webp" width="640" height="640" loading="lazy" alt="Motif Klampok Arum, foto contoh kedua yang hampir sama dengan foto pertama"><figcaption>Contoh 2, kain yang sama</figcaption></figure>
+<figure><img src="img/klampok-uji.webp" width="640" height="640" loading="lazy" alt="Motif Klampok Arum dari kain lain, bagian tengah motifnya berbeda"><figcaption>Gambar uji dari kain berbeda, motifnya tetap Klampok Arum</figcaption></figure>
+</div>
+<div class="dua-kolom">
+<div class="grafik">
+<h4>Macro F1, 20 motif dengan 3 contoh per motif (%)</h4>
+<div class="kunci"><span>Kain sama</span><span>Kain berbeda</span></div>
+<div class="metode"><span>Prototype ResNet-50</span><em>100 → 79,20</em><div class="titik" style="--a:100%;--b:79.2%"><i></i></div></div>
+<div class="metode"><span>Fine-tuning ResNet-50</span><em>100 → 78,80</em><div class="titik" style="--a:100%;--b:78.8%"><i></i></div></div>
+<div class="metode"><span>Prototype DINOv2</span><em>100 → 73,34</em><div class="titik" style="--a:100%;--b:73.34%"><i></i></div></div>
+<div class="metode"><span>Prototype CLIP</span><em>100 → 24,51</em><div class="titik" style="--a:100%;--b:24.51%"><i></i></div></div>
+<div class="metode"><span>CLIP tanpa contoh (zero-shot)</span><em>0,77 → 0,79</em><div class="titik" style="--a:.77%;--b:.79%"><i></i></div></div>
+<p class="kecil">Rata-rata 600 episode. Selisih dua metode teratas masih di dalam margin 95%, jadi keduanya setara.</p>
+</div>
+<dl class="fakta dua">
+<div><dt>Peran</dt><dd>Riset kelompok, 2026, dan naskahnya belum dipublikasikan. Saya mengerjakan bagian AI.</dd></div>
+<div><dt>Keputusan</dt><dd>Contoh dan gambar uji semula berasal dari kain yang sama. Karena itu, kami menguji ulang dengan kain lain dan membuang 78 dari 118 gambar yang hampir sama dengan contohnya.</dd></div>
+<div><dt>Hasil</dt><dd>Pada kain berbeda, prototype ResNet-50 mencapai macro F1 79,20% untuk 20 motif, dan 90,62% untuk 5 motif.</dd></div>
+<div><dt>Batasan</dt><dd>Hanya ada 40 gambar uji, satu gaya batik, dan semuanya foto studio. Foto dari kamera HP belum diuji.</dd></div>
+</dl>
+</div>
+<p class="pakai-alat kecil">PyTorch, ResNet-50, DINOv2, CLIP</p>
+</div></section>
+
+<section class="proyek" id="birdai"><div class="in">
+<div class="judul">
+<h3>BirdAI</h3>
+<div><p class="lead">Suara burung diubah menjadi gambar, supaya bisa dibaca model gambar.</p>
+<p>Tiga rekaman validasi di bawah ini dibaca dari kiri ke kanan. Makin tinggi posisinya, makin tinggi nadanya.</p></div>
+</div>
+<div class="suara">
+<figure><figcaption><span class="jawab">Grey Catbird, 57%</span><p>Benar</p></figcaption><img src="img/catbird.webp" width="1600" height="300" loading="lazy" alt="Mel-spectrogram Grey Catbird: beberapa panggilan dengan garis-garis nada bertumpuk"></figure>
+<figure><figcaption><span class="jawab">Northern Raven, 69%</span><p>Benar</p></figcaption><img src="img/raven.webp" width="1600" height="300" loading="lazy" alt="Mel-spectrogram Northern Raven: enam panggilan tebal bernada rendah"></figure>
+<figure><figcaption><span class="jawab">House Sparrow, 52%</span><p>Salah. Ini suara House Finch.</p></figcaption><img src="img/finch.webp" width="1600" height="300" loading="lazy" alt="Mel-spectrogram House Finch: kicauan pendek-pendek bernada tinggi"></figure>
+<p class="waktu kecil"><span>0 detik</span><span>5 detik</span></p>
+</div>
+<div class="dua-kolom">
+<div class="grafik">
+<h4>F1 per spesies pada data validasi</h4>
+<ol class="f1">
+<li><span>Northern Raven <em>0,93</em></span><i style="width:93%"></i></li>
+<li><span>Eurasian Collared Dove <em>0,90</em></span><i style="width:90%"></i></li>
+<li><span>Black-capped Chickadee <em>0,85</em></span><i style="width:85%"></i></li>
+<li><span>House Sparrow <em>0,84</em></span><i style="width:84%"></i></li>
+<li><span>Mallard <em>0,83</em></span><i style="width:83%"></i></li>
+<li><span>Common Tern <em>0,83</em></span><i style="width:83%"></i></li>
+<li><span>Barn Swallow <em>0,82</em></span><i style="width:82%"></i></li>
+<li><span>House Wren <em>0,81</em></span><i style="width:81%"></i></li>
+<li><span>American Robin <em>0,81</em></span><i style="width:81%"></i></li>
+<li><span>Marsh Wren <em>0,80</em></span><i style="width:80%"></i></li>
+<li><span>Carolina Wren <em>0,80</em></span><i style="width:80%"></i></li>
+<li><span>Great Horned Owl <em>0,79</em></span><i style="width:79%"></i></li>
+<li><span>Blue Jay <em>0,77</em></span><i style="width:77%"></i></li>
+<li><span>American Redstart <em>0,77</em></span><i style="width:77%"></i></li>
+<li><span>Common Yellowthroat <em>0,75</em></span><i style="width:75%"></i></li>
+<li><span>Bewick's Wren <em>0,75</em></span><i style="width:75%"></i></li>
+<li><span>Common Starling <em>0,74</em></span><i style="width:74%"></i></li>
+<li><span>Dark-eyed Junco <em>0,71</em></span><i style="width:71%"></i></li>
+<li><span>Grey Catbird <em>0,67</em></span><i style="width:67%"></i></li>
+<li><span>House Finch <em>0,62</em></span><i style="width:62%"></i></li>
+</ol>
+</div>
+<dl class="fakta dua">
+<div><dt>Peran</dt><dd>Proyek kelompok, 2025. Saya merancang model dan menulis kode pelatihannya.</dd></div>
+<div><dt>Keputusan</dt><dd>Potongan suara 5 detik diubah menjadi Mel-spectrogram, lalu dibaca EfficientNet-B0. MixUp dan Focal Loss dipakai karena jumlah rekaman per spesies tidak seimbang.</dd></div>
+<div><dt>Hasil</dt><dd>Akurasi 80,91% dan macro F1 0,79 untuk 20 spesies, pada 1.713 rekaman validasi.</dd></div>
+<div><dt>Batasan</dt><dd>Data validasi itu juga dipakai untuk memilih model, dan belum ada data uji terpisah. House Finch paling lemah: hanya 19 dari 38 rekaman yang ditebak benar.</dd></div>
+</dl>
+</div>
+<p class="pakai-alat kecil">PyTorch, EfficientNet-B0, Mel-spectrogram, Streamlit</p>
+</div></section>
+
+<section class="aplikasi"><div class="in">
+<article id="inline">
+<div class="layar"><img src="img/inline-beranda.webp" width="520" height="949" loading="lazy" alt="Beranda InLine dengan kotak chat rekomendasi AI"><img src="img/inline-keramaian.webp" width="520" height="949" loading="lazy" alt="Halaman kedai kopi di InLine dengan perkiraan keramaian per jam"></div>
+<h3>InLine</h3>
+<p class="lead">Kalau AI menyebut tempat atau harga yang tidak ada di data, jawabannya dibuang.</p>
+<p>Web app untuk mencari tempat makan di sekitar kampus BINUS. Keramaian diperkirakan dari jadwal kelas, dan chat AI memberi paling banyak tiga rekomendasi.</p>
+<dl class="fakta">
+<div><dt>Peran</dt><dd>Proyek kelompok, 2026. Saya mengembangkan aplikasinya, dari tampilan, Firebase, integrasi AI, sampai deployment.</dd></div>
+<div><dt>Hasil</dt><dd>35 dari 35 unit test lulus, dan 12 dari 13 tes end-to-end lulus.</dd></div>
+<div><dt>Batasan</dt><dd>Pemesanan dan pembayaran masih simulasi, dan rumus keramaiannya masih memakai asumsi tim.</dd></div>
+</dl>
+<p class="pakai-alat kecil">React, TypeScript, Firebase, Gemini API, Netlify</p>
+<a class="tombol utama" href="https://inlineventure.netlify.app">Buka InLine</a>
+</article>
+<article id="mindy">
+<div class="layar"><img src="img/mindy-beranda.webp" width="520" height="949" loading="lazy" alt="Beranda Mindy dengan menu catat suasana hati, latihan napas, chat, dan statistik"><img src="img/mindy-mood.webp" width="520" height="949" loading="lazy" alt="Halaman Mindy untuk mencatat suasana hati hari ini"></div>
+<h3>Mindy</h3>
+<p class="lead">Kalau chat menunjukkan kondisi krisis, aplikasi menampilkan nomor bantuan.</p>
+<p>Web app lebih dari 15 halaman untuk mencatat suasana hati, latihan pernapasan, dan bercerita ke Pip, chatbot berwujud penguin.</p>
+<dl class="fakta">
+<div><dt>Peran</dt><dd>Proyek kelompok untuk mata kuliah HCI, 2026. Dibuat dalam dua versi, yaitu React/Vite dan HTML/CSS/JS murni.</dd></div>
+<div><dt>Hasil</dt><dd>Skor System Usability Scale (SUS) 78,25 dari 10 responden.</dd></div>
+<div><dt>Batasan</dt><dd>Respondennya masih sedikit, dan Pip bukan pengganti tenaga profesional kesehatan jiwa.</dd></div>
+</dl>
+<p class="pakai-alat kecil">React, Vite, JavaScript, Gemini 2.5 Flash API, PWA</p>
+<a class="tombol utama" href="https://github.com/ArtsFroz/AOL_HCI_Mindy">Lihat kode Mindy</a>
+</article>
+</div></section>
+
+<section class="baris in" id="lainnya">
+<h2>Lomba</h2>
+<article><h3>Predictive Maintenance Tekstil</h3><p>Aplikasi yang memprediksi kebutuhan perawatan mesin di industri tekstil, disajikan lewat Streamlit. Submission AI Innovation Competition, COMPFEST&nbsp;18.</p><p><a href="https://github.com/RYNHRMNZ/Textile-Machine-Maintenance-Prediction">Lihat repo proyek tekstil</a></p></article>
+<article><h3>SRIFOTON 2025, Machine Learning</h3><p>Lomba klasifikasi gambar di Kaggle, HMIF Universitas Sriwijaya. Saya membantu tim mengerjakan model Vision Transformer untuk babak final.</p><p>Finalis, tim beranggota 3 orang</p></article>
+<article><h3>FORTEX 6.0, Data Science</h3><p>HMIF Universitas Al-Azhar Indonesia. Saya membantu riset literatur tentang pH tanah dan model awal Random Forest untuk kejernihan air.</p><p>Peserta, November 2025</p></article>
+</section>
+
+<section class="baris in" id="keahlian">
+<h2>Keahlian</h2>
+<dl>
+<div><dt>Machine learning</dt><dd>PyTorch, transfer learning, klasifikasi gambar, few-shot learning</dd><dd class="kecil">Terlihat di <a href="#freshscan">FreshScan GPT</a>, <a href="#batik">Batik Nitik</a>, dan <a href="#birdai">BirdAI</a></dd></div>
+<div><dt>LLM</dt><dd>Fine-tuning LoRA, prompt engineering, Gemini API</dd><dd class="kecil">Terlihat di <a href="#freshscan">FreshScan GPT</a>, <a href="#inline">InLine</a>, dan <a href="#mindy">Mindy</a></dd></div>
+<div><dt>Web dan backend</dt><dd>React, Vite, Flask, Streamlit, Firebase, Netlify</dd><dd class="kecil">Terlihat di <a href="#inline">InLine</a>, <a href="#mindy">Mindy</a>, <a href="#freshscan">FreshScan GPT</a>, dan <a href="#birdai">BirdAI</a></dd></div>
+<div><dt>Bahasa pemrograman</dt><dd>Python, JavaScript, TypeScript, HTML/CSS, C, Pine Script</dd></div>
+<div><dt>Alat</dt><dd>Git/GitHub, alat bantu AI, Figma, Cisco Packet Tracer</dd></div>
+</dl>
+</section>
 </main>
 
-<style>
-footer{background:var(--deep);color:var(--ondeep);padding-block:clamp(40px,6vw,72px)}
-footer p{margin-top:14px}.k{display:flex;flex-wrap:wrap;gap:0 14px}.k a{overflow-wrap:anywhere}footer a.g{display:inline-block;margin-top:22px;padding:13px 22px;background:#fbdce3;color:#350d1c;font-weight:600;text-decoration:none}footer a.g:hover{background:#fff}
-</style>
-<footer><div class="in"><h2>Terbuka untuk magang AI/ML</h2><p>Saya mencari tempat magang melalui program Enrichment Binus. Berbasis di Kabupaten Bogor, Jawa Barat.</p><div class="k"><a class="g" href="mailto:thomaswiraputra181907154@gmail.com">thomaswiraputra181907154@gmail.com</a><a class="g" href="https://www.linkedin.com/in/thomas-putra-225a14325">LinkedIn</a><a class="g" href="https://github.com/ArtsFroz">GitHub</a></div></div></footer>
+<footer id="kontak"><div class="in">
+<h2>Saya mencari tempat magang AI/ML</h2>
+<p class="lead">Lewat program Enrichment Binus University. Berdomisili di Kabupaten Bogor, Jawa Barat.</p>
+<div class="aksi"><a class="tombol utama" href="mailto:thomaswiraputra181907154@gmail.com">thomaswiraputra181907154@gmail.com</a><a class="tombol" href="https://www.linkedin.com/in/thomas-putra-225a14325">LinkedIn</a><a class="tombol" href="https://github.com/ArtsFroz">GitHub</a></div>
+<p class="sumber">Foto batik: dataset Batik Nitik 960 dan Batik Nitik Sarimbit 120 (Minarno dkk.). Rekaman burung: xeno-canto <a href="https://xeno-canto.org/433089">XC433089</a> (Phil Brown), <a href="https://xeno-canto.org/560493">XC560493</a> (Bobby Wilcox), dan <a href="https://xeno-canto.org/286429">XC286429</a> (Jerald R), diubah menjadi spectrogram, lisensi <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.id">CC BY-NC-SA 4.0</a>.</p>
+</div></footer>
+
+<script>
+(function(){var g=document.getElementById("geser"),r=g.querySelector("input");
+r.addEventListener("input",function(){g.classList.add("pakai");g.style.setProperty("--x",r.value+"%")})})();
+</script>
 </body>
 </html>
